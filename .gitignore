@@ -8,3 +8,8 @@ nwjs
 Practice
 node_modules
 getFontName.js
+
+# OS generated files
+.DS_Store
+._*
+Thumbs.db
